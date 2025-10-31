@@ -1,0 +1,21 @@
+total 36
+drwxr-x--- 5 admin123 admin123 4096 Jun 16 11:21 .
+drwxr-xr-x 3 root     root     4096 Dec  4  2023 ..
+lrwxrwxrwx 1 admin123 admin123   23 Feb  7  2024 .aws -> /mnt/c/Users/lyuti/.aws
+lrwxrwxrwx 1 admin123 admin123   25 Feb  7  2024 .azure -> /mnt/c/Users/lyuti/.azure
+-rw------- 1 admin123 admin123  796 Jun 16 12:07 .bash_history
+-rw-r--r-- 1 admin123 admin123  220 Dec  4  2023 .bash_logout
+-rw-r--r-- 1 admin123 admin123 3771 Dec  4  2023 .bashrc
+drwx------ 2 admin123 admin123 4096 Feb  7  2024 .cache
+drwxr-xr-x 5 admin123 admin123 4096 May 22 10:56 .docker
+-rw-r--r-- 1 admin123 admin123    0 Oct 31 16:22 .motd_shown
+-rw-r--r-- 1 admin123 admin123  807 Dec  4  2023 .profile
+-rw-r--r-- 1 admin123 admin123    0 Jun 16 11:21 .sudo_as_admin_successful
+drwxr-xr-x 2 admin123 admin123 4096 Oct 31 16:26 123abc
+/home/admin123/123abc
+cd ..
+mkdir ./future_projects
+cp ./fruits.txt ./future_projects
+cp ./future_projects/fruits.txt ./future_projects/berries.txt
+cat ./future_projects/fruits.txt | grep 'berry' >> ./future_projects/berries.txt
+rm -r ./day1
